@@ -1,0 +1,524 @@
+[
+  {
+    "id": "M00",
+    "name": "The Fool",
+    "meaning": "Beginnings",
+    "parents": []
+  },
+  {
+    "id": "M01",
+    "name": "The Magician",
+    "meaning": "Creation",
+    "parents": []
+  },
+  {
+    "id": "M02",
+    "name": "The High Priestess",
+    "meaning": "Intuition",
+    "parents": []
+  },
+  {
+    "id": "M03",
+    "name": "The Empress",
+    "meaning": "Nurturing",
+    "parents": []
+  },
+  {
+    "id": "M04",
+    "name": "The Emperor",
+    "meaning": "Structure",
+    "parents": []
+  },
+  {
+    "id": "M05",
+    "name": "The Hierophant",
+    "meaning": "Tradition",
+    "parents": []
+  },
+  {
+    "id": "M06",
+    "name": "The Lovers",
+    "meaning": "Connection",
+    "parents": []
+  },
+  {
+    "id": "M07",
+    "name": "The Chariot",
+    "meaning": "Direction",
+    "parents": []
+  },
+  {
+    "id": "M08",
+    "name": "Strength",
+    "meaning": "Compassion",
+    "parents": []
+  },
+  {
+    "id": "M09",
+    "name": "The Hermit",
+    "meaning": "Reflection",
+    "parents": []
+  },
+  {
+    "id": "M10",
+    "name": "Wheel of Fortune",
+    "meaning": "Change",
+    "parents": []
+  },
+  {
+    "id": "M11",
+    "name": "Justice",
+    "meaning": "Balance",
+    "parents": []
+  },
+  {
+    "id": "M12",
+    "name": "The Hanged Man",
+    "meaning": "Perspective",
+    "parents": []
+  },
+  {
+    "id": "M13",
+    "name": "Death",
+    "meaning": "Transformation",
+    "parents": []
+  },
+  {
+    "id": "M14",
+    "name": "Temperance",
+    "meaning": "Harmony",
+    "parents": []
+  },
+  {
+    "id": "M15",
+    "name": "The Devil",
+    "meaning": "Attachment",
+    "parents": []
+  },
+  {
+    "id": "M16",
+    "name": "The Tower",
+    "meaning": "Reconstruction",
+    "parents": []
+  },
+  {
+    "id": "M17",
+    "name": "The Star",
+    "meaning": "Hope",
+    "parents": []
+  },
+  {
+    "id": "M18",
+    "name": "The Moon",
+    "meaning": "Uncertainty",
+    "parents": []
+  },
+  {
+    "id": "M19",
+    "name": "The Sun",
+    "meaning": "Joy",
+    "parents": []
+  },
+  {
+    "id": "M20",
+    "name": "Judgement",
+    "meaning": "Renewal",
+    "parents": []
+  },
+  {
+    "id": "M21",
+    "name": "The World",
+    "meaning": "Wholeness",
+    "parents": []
+  },
+  {
+    "id": "Wa01",
+    "name": "Ace of Wands",
+    "meaning": "Potential in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa02",
+    "name": "Two of Wands",
+    "meaning": "Partnership in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa03",
+    "name": "Three of Wands",
+    "meaning": "Growth in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa04",
+    "name": "Four of Wands",
+    "meaning": "Stability in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa05",
+    "name": "Five of Wands",
+    "meaning": "Challenge in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa06",
+    "name": "Six of Wands",
+    "meaning": "Adjustment in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa07",
+    "name": "Seven of Wands",
+    "meaning": "Resolve in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa08",
+    "name": "Eight of Wands",
+    "meaning": "Practice in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa09",
+    "name": "Nine of Wands",
+    "meaning": "Resilience in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa10",
+    "name": "Ten of Wands",
+    "meaning": "Completion in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa11",
+    "name": "Page of Wands",
+    "meaning": "Curiosity in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa12",
+    "name": "Knight of Wands",
+    "meaning": "Action in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa13",
+    "name": "Queen of Wands",
+    "meaning": "Care in creativity",
+    "parents": []
+  },
+  {
+    "id": "Wa14",
+    "name": "King of Wands",
+    "meaning": "Mastery in creativity",
+    "parents": []
+  },
+  {
+    "id": "Cu01",
+    "name": "Ace of Cups",
+    "meaning": "Potential in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu02",
+    "name": "Two of Cups",
+    "meaning": "Partnership in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu03",
+    "name": "Three of Cups",
+    "meaning": "Growth in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu04",
+    "name": "Four of Cups",
+    "meaning": "Stability in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu05",
+    "name": "Five of Cups",
+    "meaning": "Challenge in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu06",
+    "name": "Six of Cups",
+    "meaning": "Adjustment in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu07",
+    "name": "Seven of Cups",
+    "meaning": "Resolve in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu08",
+    "name": "Eight of Cups",
+    "meaning": "Practice in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu09",
+    "name": "Nine of Cups",
+    "meaning": "Resilience in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu10",
+    "name": "Ten of Cups",
+    "meaning": "Completion in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu11",
+    "name": "Page of Cups",
+    "meaning": "Curiosity in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu12",
+    "name": "Knight of Cups",
+    "meaning": "Action in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu13",
+    "name": "Queen of Cups",
+    "meaning": "Care in emotion",
+    "parents": []
+  },
+  {
+    "id": "Cu14",
+    "name": "King of Cups",
+    "meaning": "Mastery in emotion",
+    "parents": []
+  },
+  {
+    "id": "Sw01",
+    "name": "Ace of Swords",
+    "meaning": "Potential in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw02",
+    "name": "Two of Swords",
+    "meaning": "Partnership in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw03",
+    "name": "Three of Swords",
+    "meaning": "Growth in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw04",
+    "name": "Four of Swords",
+    "meaning": "Stability in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw05",
+    "name": "Five of Swords",
+    "meaning": "Challenge in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw06",
+    "name": "Six of Swords",
+    "meaning": "Adjustment in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw07",
+    "name": "Seven of Swords",
+    "meaning": "Resolve in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw08",
+    "name": "Eight of Swords",
+    "meaning": "Practice in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw09",
+    "name": "Nine of Swords",
+    "meaning": "Resilience in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw10",
+    "name": "Ten of Swords",
+    "meaning": "Completion in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw11",
+    "name": "Page of Swords",
+    "meaning": "Curiosity in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw12",
+    "name": "Knight of Swords",
+    "meaning": "Action in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw13",
+    "name": "Queen of Swords",
+    "meaning": "Care in thought",
+    "parents": []
+  },
+  {
+    "id": "Sw14",
+    "name": "King of Swords",
+    "meaning": "Mastery in thought",
+    "parents": []
+  },
+  {
+    "id": "Pe01",
+    "name": "Ace of Pentacles",
+    "meaning": "Potential in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe02",
+    "name": "Two of Pentacles",
+    "meaning": "Partnership in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe03",
+    "name": "Three of Pentacles",
+    "meaning": "Growth in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe04",
+    "name": "Four of Pentacles",
+    "meaning": "Stability in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe05",
+    "name": "Five of Pentacles",
+    "meaning": "Challenge in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe06",
+    "name": "Six of Pentacles",
+    "meaning": "Adjustment in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe07",
+    "name": "Seven of Pentacles",
+    "meaning": "Resolve in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe08",
+    "name": "Eight of Pentacles",
+    "meaning": "Practice in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe09",
+    "name": "Nine of Pentacles",
+    "meaning": "Resilience in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe10",
+    "name": "Ten of Pentacles",
+    "meaning": "Completion in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe11",
+    "name": "Page of Pentacles",
+    "meaning": "Curiosity in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe12",
+    "name": "Knight of Pentacles",
+    "meaning": "Action in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe13",
+    "name": "Queen of Pentacles",
+    "meaning": "Care in material life",
+    "parents": []
+  },
+  {
+    "id": "Pe14",
+    "name": "King of Pentacles",
+    "meaning": "Mastery in material life",
+    "parents": []
+  },
+  {
+    "id": "C01",
+    "name": "The Lantern",
+    "meaning": "Inner guidance",
+    "parents": [
+      "M09",
+      "M17"
+    ]
+  },
+  {
+    "id": "C02",
+    "name": "The Excavation",
+    "meaning": "Exploring buried feelings",
+    "parents": [
+      "M09",
+      "M18"
+    ]
+  },
+  {
+    "id": "C03",
+    "name": "The Echo",
+    "meaning": "Reclaiming your voice",
+    "parents": [
+      "M18",
+      "M20"
+    ]
+  },
+  {
+    "id": "C04",
+    "name": "The Confluence",
+    "meaning": "Integration",
+    "parents": [
+      "M14",
+      "M20"
+    ]
+  },
+  {
+    "id": "C05",
+    "name": "The Sanctuary",
+    "meaning": "Safety and tenderness",
+    "parents": [
+      "M03",
+      "M17"
+    ]
+  },
+  {
+    "id": "C06",
+    "name": "The Threshold",
+    "meaning": "Emerging possibilities",
+    "parents": [
+      "M21",
+      "M09"
+    ]
+  }
+]

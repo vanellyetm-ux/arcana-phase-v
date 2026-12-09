@@ -1,0 +1,5 @@
+# Arcana — Meta Dimensional Studio
+MCP plugin source prototype. Install dependencies with `python -m pip install -r requirements.txt`, then run `python server.py` with a compatible local MCP client over stdio. For ChatGPT installation a supported hosted integration and authorization are required; this package is not an installed ChatGPT plugin. The registry is read-only through the tools. Artwork returns a creative brief, not a generated image. Three prior paintings are bundled as references. No Meta provider is connected. No prediction claims. Runtime integration has not been tested.
+
+## Phase V preview preparation
+Original registry and artwork preserved. Run `python fixture.py` before deployment. Import this directory into a new GitHub repository and connect it to a new Vercel Python project. Deploy a preview, then run `python verify_live.py https://YOUR-PREVIEW.vercel.app`. REST health, registry and draw endpoints are provided; these are not MCP HTTP endpoints. The original stdio MCP server is retained. Remote MCP transport and artwork provider integration remain pending. No production promotion is authorized by this package.
